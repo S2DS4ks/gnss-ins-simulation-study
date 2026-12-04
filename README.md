@@ -2,6 +2,8 @@
 
 [简体中文](README_CN.md)
 
+**Technical stack** · MATLAB, Simulink, offline estimation
+
 ## Project Overview
 
 Course simulation evidence for inertial integration and position/velocity correction with synthetic observations.
@@ -36,7 +38,7 @@ Illustrative fitted curves and generated samples provide no field measurements o
 
 ## Repository Structure
 
-This entry contains the English and Chinese technical summaries. The corresponding local evidence package holds the supporting files and replay artifacts where available.
+This public edition includes bilingual technical notes and a system diagram. The setup section describes the historical engineering environment and entry points.
 
 ## Installation and Usage
 
